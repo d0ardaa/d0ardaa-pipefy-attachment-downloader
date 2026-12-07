@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+downloads/
+Anexos_Pipefy/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.msg
+*.eml
+*.part
+*.log
